@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="commodities" size="1.000000 1.499250" />
+    <ImageTarget name="Capsicum" size="1.000000 0.562321" />
+  </Tracking>
+</QCARConfig>
